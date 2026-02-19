@@ -1,7 +1,7 @@
 # Rice Harvest Prediction Analysis for my Gemastik 2025
 
 ### 📌 Project Overview
-This repository contains the source code for my submission to **KTI (Karya Tulis Ilmiah) Gemastik (Pagelaran Mahasiswa Nasional Bidang Teknologi Informasi dan Komunikasi)2025**. The goal was to predict rice production in Sumatra based on historical data using Machine Learning.
+This repository contains the source code for my submission to **KTI (Karya Tulis Ilmiah) Gemastik (Pagelaran Mahasiswa Nasional Bidang Teknologi Informasi dan Komunikasi) 2025**. The goal was to predict rice production in Sumatra based on historical data using Machine Learning.
 
 ### 🛠️ Tech Stack
 * **Language:** Python
